@@ -1,0 +1,5 @@
+Before All Hook: This runs once before all tests
+Product added to cart successfully
+logout successful
+After Each Hook: This runs after each test
+After All Hook: This runs once after all tests
