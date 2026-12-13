@@ -7,7 +7,7 @@ test('has title', async ({}) => {
   const browser = await chromium.launch();
   // Create a new browser context
   const context = await browser.newContext();
-  // Create a new page in the context weee
+  // Create a new page in the context weeef
   const page = await context.newPage();
 
   // Navigate to the Playwright website
